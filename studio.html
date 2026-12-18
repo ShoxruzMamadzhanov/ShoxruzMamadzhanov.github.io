@@ -37,6 +37,7 @@ nav ul a{display:block;white-space:nowrap;padding:8px 15px;border:1px solid rgba
 .hl{max-width:36ch;color:var(--mute);font-size:clamp(16px,1.25vw,21px);line-height:1.5;margin-top:clamp(18px,2vw,30px)}
 .hf{display:flex;gap:clamp(22px,3.5vw,64px);margin-top:clamp(24px,3vw,44px);padding-top:clamp(18px,2vw,28px);border-top:1px solid var(--line,rgba(255,255,255,.14))}
 .hf b{display:block;font-family:Anton,sans-serif;font-weight:400;font-size:clamp(40px,4.4vw,84px);line-height:1}
+.hf .ap img{display:block;width:auto;height:clamp(40px,4.4vw,84px);object-fit:contain}
 .hf span{color:var(--mute);font-size:11px;letter-spacing:.12em;text-transform:uppercase}
 .hk{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 26px;margin-top:clamp(24px,3vw,44px)}
 .hk span{width:100%;color:var(--mute);font-size:11px;letter-spacing:.12em;text-transform:uppercase}
@@ -57,7 +58,7 @@ nav ul a{display:block;white-space:nowrap;padding:8px 15px;border:1px solid rgba
 .vf .tc{position:absolute;bottom:18px;left:44px;color:#fff}
 .vf .fmt{position:absolute;top:18px;right:44px;color:#fff;opacity:.8}
 @keyframes bl{50%{opacity:0}}
-@media(max-width:860px){.hero{grid-template-columns:1fr;align-items:start;padding-top:76px}.hero .vf{width:100%;height:auto;min-height:0;aspect-ratio:9/14}.hero h1{font-size:clamp(48px,17vw,130px)}.hf b{font-size:44px}}
+@media(max-width:860px){.hero{grid-template-columns:1fr;align-items:start;padding-top:76px}.hero .vf{width:100%;height:auto;min-height:0;aspect-ratio:9/14}.hero h1{font-size:clamp(48px,17vw,130px)}.hf b{font-size:44px}.hf .ap img{height:44px}}
 /* section heads */
 .sh{display:grid;grid-template-columns:1fr minmax(200px,clamp(280px,20vw,420px));align-items:end;gap:24px;padding:clamp(90px,12vw,180px) 0 clamp(20px,3vw,36px);border-bottom:1px solid var(--line)}
 .sh h2{font-family:Anton,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(64px,12vw,300px);line-height:.84;display:flex;align-items:flex-start;gap:.12em}
@@ -137,7 +138,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
   <div class="lab mono rv"><span><b>Director</b> · Producer</span><span><b>August Production</b> rahbari</span><span>Toshkent</span></div>
   <h1 class="rv"><span>Shoxruz</span><span class="o">Mamadzhanov</span></h1>
   <p class="hl rv">Musiqiy kliplar, snippetlar va Sayro Project rejissyori va prodyuseri.</p>
-  <div class="hf rv"><div><b>15+</b><span class="mono">Musiqiy klip</span></div><div><b id="hA">7</b><span class="mono">Ijrochi</span></div></div>
+  <div class="hf rv"><div><b>15+</b><span class="mono">Musiqiy klip</span></div><div><b id="hA">7</b><span class="mono">Ijrochi</span></div><div class="ap"><img src="m/august.png" alt="August Production"><span class="mono">Rahbari</span></div></div>
  </div>
 </header>
 
@@ -200,7 +201,7 @@ const limit=(s,g)=>{const kids=[...g.children];const more=el('button','more mono
   <div class="vf rv"><video data-src="m/haqida.mp4" poster="m/haqida.jpg" muted loop playsinline preload="none"></video><i></i><i></i><i></i><i></i><span class="rec mono">Rec</span><span class="tc mono" id="tc2">00:00:00:00</span></div>
   <div>
    <div class="big rv">15+<small>musiqiy klip — rejissyor va prodyuser sifatida.</small></div>
-   <div class="rows rv"><div><span>Rol</span><b>Director · Producer</b></div><div><span>Studiya</span><b>August Production rahbari</b></div><div><span>Ijrochilar</span><b>${artists.map(esc).join(', ')}</b></div><div><span>Loyiha</span><b>Sayro Project</b></div><div><span>Ish</span><b>Musiqiy klip · Snippet</b></div></div>
+   <div class="rows rv"><div><span>Rol</span><b>Director · Producer</b></div><div><span>Studiya</span><b><img src="m/august.png" alt="" style="display:inline-block;width:auto;height:1.6em;vertical-align:middle;margin-right:.5em">August Production rahbari</b></div><div><span>Ijrochilar</span><b>${artists.map(esc).join(', ')}</b></div><div><span>Loyiha</span><b>Sayro Project</b></div><div><span>Ish</span><b>Musiqiy klip · Snippet</b></div></div>
   </div>
  </div>`;main.appendChild(s)}
 
