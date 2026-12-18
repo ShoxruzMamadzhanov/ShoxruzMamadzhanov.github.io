@@ -35,6 +35,7 @@ nav .lk a{display:inline-block;padding:7px 13px;border:1.5px solid var(--ink);bo
 .hero .sub b{color:var(--red);font-weight:600}
 .me{position:absolute;pointer-events:none;user-select:none;z-index:1}
 .hero .me{right:-9vw;bottom:-2px;height:min(78svh,820px);filter:drop-shadow(0 20px 30px rgba(0,0,0,.08))}
+.hero .aplogo{position:absolute;right:clamp(20px,7vw,120px);top:150px;height:clamp(40px,4vw,60px);width:auto;z-index:3;transform:rotate(3deg)}
 .hero .down{position:absolute;left:50%;bottom:30px;transform:translateX(-50%);font-size:26px;z-index:3}
 .arrow{display:inline-block;width:1.9em;height:.8em;overflow:visible}
 .arrow path{fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
@@ -75,6 +76,7 @@ section.col{position:relative;padding:clamp(70px,10vh,120px) 0 clamp(40px,8vh,90
 .about .facts{display:flex;gap:36px;margin-top:28px;flex-wrap:wrap}
 .about .facts b{display:block;font-family:'Permanent Marker',cursive;font-size:clamp(44px,5vw,72px);font-weight:400;line-height:1}
 .about .facts span{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--red);font-weight:500}
+.about .facts .ap img{display:block;height:clamp(44px,5vw,72px);width:auto;margin-bottom:2px}
 .about .me{right:-4vw;bottom:0;height:min(70vh,700px);opacity:1}
 
 footer{border-top:1.5px solid var(--ink);padding:22px clamp(16px,4vw,48px) calc(22px + env(safe-area-inset-bottom));display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:500}
@@ -105,9 +107,12 @@ footer a{text-decoration:none}
  .hero .me{right:-26vw;height:52svh}
  .hero .sub{top:96px;bottom:auto;left:16px;font-size:10px}
  .hero .here{top:150px}
- .hero .down{display:none}
+ .hero .aplogo{top:auto;bottom:24px;left:16px;right:auto;height:40px}
+ .hero .aplogo{position:absolute;right:clamp(20px,7vw,120px);top:150px;height:clamp(40px,4vw,60px);width:auto;z-index:3;transform:rotate(3deg)}
+.hero .down{display:none}
  .side{display:none}
- .about .me{right:-30vw;height:46vh;opacity:.95}
+ .about .facts .ap img{display:block;height:clamp(44px,5vw,72px);width:auto;margin-bottom:2px}
+.about .me{right:-30vw;height:46vh;opacity:.95}
  .about{min-height:auto;padding-bottom:48vh}
  .it .lb{font-size:7px}
 }
@@ -125,6 +130,7 @@ footer a{text-decoration:none}
  <h1 class="hand"><span>SHOXRUZ</span><span>MAMADZHANOV</span></h1>
  <div class="sub">Director <b>·</b> Producer <b>·</b> August Production rahbari <b>·</b> Toshkent</div>
  <div class="down note">ishlarim pastda ↓</div>
+ <img class="aplogo" src="m/august_k.png" alt="August Production">
  <img class="me" src="m/me.webp" alt="Shoxruz Mamadzhanov" fetchpriority="high">
 </header>
 
@@ -134,7 +140,7 @@ footer a{text-decoration:none}
  <h2 class="hand">MEN HAQIMDA</h2>
  <div class="txt">
   <p class="note">Shoxruz Mamadzhanov. August Production rahbari. Musiqiy kliplar, snippetlar va Sayro Project ortidagi rejissyor va prodyuser.</p>
-  <div class="facts"><div><b>15+</b><span>Musiqiy klip</span></div><div><b id="nA">7</b><span>Ijrochi</span></div></div>
+  <div class="facts"><div><b>15+</b><span>Musiqiy klip</span></div><div><b id="nA">7</b><span>Ijrochi</span></div><div class="ap"><img src="m/august_k.png" alt="August Production"><span>Rahbari</span></div></div>
  </div>
  <img class="me" src="m/me.webp" alt="" loading="lazy">
 </section>
